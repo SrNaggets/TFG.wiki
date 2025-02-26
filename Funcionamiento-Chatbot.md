@@ -60,7 +60,7 @@ Si el usuario pregunta: *"¿Cómo se elabora el vino Fino?"*
 - Registrado en **DeepSeek Platform** para obtener una **API Key**.
 - La API Key está disponible en un archivo dentro del Drive.
 
-## 4.2 Configuración del Entorno de Desarrollo en Python
+### 4.2 Configuración del Entorno de Desarrollo en Python
 - Instalé **Python** 3.13.2.
 - Creé un entorno virtual llamado **`tfg-deepseek`** para aislar las dependencias del proyecto.
 - Instalé la biblioteca **`requests`**, ya que es muy útil para gestionar la comunicación con la API de Deepseek mediante **solicitudes HTTP (POST y GET)**.
