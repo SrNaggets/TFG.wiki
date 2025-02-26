@@ -2,7 +2,7 @@
 
 Hacer llegar la riqueza de los vinos del Marco de Jerez a cualquier persona sin la necesidad de una ardua investigación.
 
-###  2) Objetivos del Sistema
+### 2 ) Objetivos del Sistema
 
 El desarrollo de un portal web interactivo que hará accesible la información sobre los vinos del Marco de Jerez mediante visualizaciones gráficas y un chatbot inteligente. El portal web tendrá tres modos de acceso:
 
