@@ -56,18 +56,5 @@ Si el usuario pregunta: *"¿Cómo se elabora el vino Fino?"*
 
 ## **4. Pasos seguidos**
 
-### 4.1 Registro en Deepseek Platform
-- Registrado en **DeepSeek Platform** para obtener una **API Key**.
-- La API Key está disponible en un archivo dentro del Drive y como variable de entorno de usuario.
-
-### 4.2 Configuración del Entorno de Desarrollo en Python
-- Instalé **Python** 3.13.2.
-- Creé un entorno virtual llamado **`tfg-deepseek`** para aislar las dependencias del proyecto.
-- Instalé la biblioteca **`requests`**, ya que es muy útil para gestionar la comunicación con la API de Deepseek mediante **solicitudes HTTP (POST y GET)**.
-- Instalé la biblioteca chromadb pues voy a usar esta base de datos vectorial. Para ello he tenido que installar Visual Studio Build Tools.
-
-### 4.3 Creación de archivo de prueba python para comprobar la conexión con Deepseek
-
-- Instalé VS Code junto con la extensión de Python y configuré VS Code para que use el entorno virtual.
-- Cree un archivo de prueba para verificar la conexción con Deepseek (test_deepseek.py)
+### 1 ) Instalación y Configuración de Ollama con DeepSeek-R1
 
