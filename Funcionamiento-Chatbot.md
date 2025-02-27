@@ -58,7 +58,7 @@ Si el usuario pregunta: *"¿Cómo se elabora el vino Fino?"*
 
 ### 4.1 Registro en Deepseek Platform
 - Registrado en **DeepSeek Platform** para obtener una **API Key**.
-- La API Key está disponible en un archivo dentro del Drive.
+- La API Key está disponible en un archivo dentro del Drive y como variable de entorno de usuario.
 
 ### 4.2 Configuración del Entorno de Desarrollo en Python
 - Instalé **Python** 3.13.2.
