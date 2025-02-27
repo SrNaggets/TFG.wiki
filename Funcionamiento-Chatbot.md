@@ -66,3 +66,8 @@ Si el usuario pregunta: *"¿Cómo se elabora el vino Fino?"*
 - Instalé la biblioteca **`requests`**, ya que es muy útil para gestionar la comunicación con la API de Deepseek mediante **solicitudes HTTP (POST y GET)**.
 - Instalé la biblioteca chromadb pues voy a usar esta base de datos vectorial. Para ello he tenido que installar Visual Studio Build Tools.
 
+### 4.3 Creación de archivo de prueba python para comprobar la conexión con Deepseek
+
+- Instalé VS Code junto con la extensión de Python y configuré VS Code para que use el entorno virtual.
+- Cree un archivo de prueba para verificar la conexción con Deepseek (test_deepseek.py)
+
