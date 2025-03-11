@@ -65,4 +65,11 @@ Si el usuario pregunta: *"¿Cómo se elabora el vino Fino?"*
 
 - En la CMD usar "ollama run deepseek-r1:8b"
 
-### 3)
+### 3) Instalación de ChromaDB en mi entorno python
+
+Los paquetes serán:
+
+- chromadb → Base de datos vectorial. 
+- langchain → Ayuda a gestionar la recuperación de información. 
+- pypdf → Para extraer texto de archivos PDF. 
+- python-docx → Para extraer texto de archivos DOCX. 
