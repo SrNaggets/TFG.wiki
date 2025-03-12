@@ -73,3 +73,7 @@ Los paquetes serán:
 - langchain → Ayuda a gestionar la recuperación de información. 
 - pypdf → Para extraer texto de archivos PDF. 
 - python-docx → Para extraer texto de archivos DOCX. 
+
+### 4) Procesar la información de los documentos en ChromaDB
+
+Ahora necesitamos extraer el texto de los documentos que contienen la información sobre los vinos y almacenarlo en ChromaDB para que Deepseek pueda acceder a el
