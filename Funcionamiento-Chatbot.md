@@ -76,4 +76,4 @@ Los paquetes serán:
 
 ### 4) Procesar la información de los documentos en ChromaDB
 
-Ahora necesitamos extraer el texto de los documentos que contienen la información sobre los vinos y almacenarlo en ChromaDB para que Deepseek pueda acceder a el
+Ahora necesitamos extraer el texto de los documentos que contienen la información sobre los vinos y almacenarlo en ChromaDB para que Deepseek pueda acceder a él. El archivo python para hacer esto se encuentra en Code -> indexar_documentos
