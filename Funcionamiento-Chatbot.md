@@ -59,11 +59,11 @@ Si el usuario pregunta: *"¿Cómo se elabora el vino Fino?"*
 ### 1 ) Instalación y Configuración de Ollama con DeepSeek-R1
 
 - Se instala Ollama para Windows
-- Se usa la CMD para mediante comando pull instalar el modelo de DeepSeek, he instalado el modelo 8b, debido a su equilibrio entre precisión y eficiencia, permitiendo generar respuestas coherentes y contextualizadas sin requerir hardware extremadamente potente. Con 16GB de RAM o una GPU con al menos 6GB de VRAM, este modelo ofrece un rendimiento adecuado para responder consultas sobre los vinos de Jerez, asegurando tiempos de respuesta razonables y evitando el uso excesivo de recursos.
+- Se usa la CMD para mediante comando pull instalar el modelo de DeepSeek, he instalado el modelo 14b que es el máximo al que puedo aspirar con mi hardware.
 
 ### 2 ) Probar Deepseek
 
-- En la CMD usar "ollama run deepseek-r1:8b"
+- En la CMD usar "ollama run deepseek-r1:14b"
 
 ### 3) Instalación de ChromaDB en mi entorno python
 
