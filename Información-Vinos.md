@@ -1,7 +1,7 @@
 ## **Marco de Jerez:**
 
-* **Es la región geográfica real y tradicional** donde históricamente se han cultivado las uvas y elaborado los vinos de Jerez.
-* **Se refiere al área física delimitada** que abarca los municipios principales de Jerez de la Frontera, El Puerto de Santa María y Sanlúcar de Barrameda, así como otros municipios productores.
+* Es la región geográfica donde se cultivan las uvas y se lleva a cabo todo el proceso de elaboración del vino
+* Abarca los municipios de: Jerez de la Frontera, El Puerto de Santa María , Sanlúcar de Barrameda, Chipiona, Chiclana de la Frontera, Trebujena, Rota, Puerto Real y Lebrija. En todos estos municipios se pueden cultivar las uvas amparadas por la Denominación de Origen Jerez-Xérès-Sherry y Manzanilla-Sanlúcar de Barrameda. Sin embargo
 * **Es un concepto más amplio que incluye el terroir** (la combinación de suelo, clima, geografía y otros factores ambientales) y las tradiciones culturales y vitivinícolas de la zona.
 * **Es la base física sobre la cual se asienta la Denominación de Origen.**
 
