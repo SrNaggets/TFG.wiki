@@ -17,4 +17,4 @@
 ## **Denominación de Origen Manzanilla-Sanlúcar de Barrameda:**
 
 * Todos los vinos amparados bajo esta denominación deben elaborarse en Sanlúcar de Barrameda, aprovechando su clima atlántico y alta humedad, que favorece una crianza biológica muy particular.
-* La uva autorizada es Palomino Fino, el tipo de crianza Biológica bajo velo de flor y los tipos de vino: Manzanilla, Manzanilla Pesada y Manzanilla en Rama.
+* La uva autorizada es Palomino Fino, el tipo de crianza Biológica bajo velo de flor y los tipos de vino: Manzanilla, Manzanilla Pasada y Manzanilla en Rama.
