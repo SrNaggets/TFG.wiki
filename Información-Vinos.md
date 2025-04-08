@@ -11,8 +11,8 @@
 * **Garantiza el origen y la autenticidad** de los vinos de Jerez para los consumidores.
 * **Está gestionada por el Consejo Regulador de las Denominaciones de Origen "Jerez-Xérès-Sherry" y "Manzanilla-Sanlúcar de Barrameda".**
 * **Es un término más técnico y legal** que se utiliza en el etiquetado de los vinos y en la legislación vinícola.
-* Los tipos de vinos amparados por esta D.O son: Fino, Manzanilla, Palo Cortado, Amontillado, Oloroso, Pedro Ximenez, Moscatel, Cream, Medium Cream y Pale Cream.
-* Los municipios donde pueden cultivarse las uvas amparadas por esta D.O coinciden con los municipios del Marco de Jerez. Sin embargo la crianza de todos los vinos excepto la Manzanilla debe darse en Jerez-Puerto de Santa Maria- Sanlucar de Barrameda. Siendo Sanlucar el único municipio donde se puede cultivar la Manzanilla. También hay una excepción para el vino Moscatel pues los mejores campos de cultivo de la uva Moscatel se encuentran en Chipiona por lo tanto los pasos de elaboración del vino Moscatel anteriores a la crianza se suelen dar en Chipiona pero si quiere ser amparado por la D.O la crianza debe suceder en los 3 municipios nombrados.
+* Los tipos de vinos amparados por esta D.O son: Fino, Palo Cortado, Amontillado, Oloroso, Pedro Ximenez, Moscatel, Cream, Medium Cream y Pale Cream.
+* Los municipios donde pueden cultivarse las uvas amparadas por esta D.O coinciden con los municipios del Marco de Jerez. Sin embargo la crianza de todos los vinos excepto la Manzanilla debe darse en Jerez-Puerto de Santa Maria- Sanlucar de Barrameda. Siendo Sanlucar el único municipio donde se puede cultivar la Manzanilla dando lugar a otra D.O. También hay una excepción para el vino Moscatel pues los mejores campos de cultivo de la uva Moscatel se encuentran en Chipiona por lo tanto los pasos de elaboración del vino Moscatel anteriores a la crianza se suelen dar en Chipiona pero si quiere ser amparado por la D.O la crianza debe suceder en los 3 municipios nombrados.
 
 ## **Denominación de Origen Manzanilla-Sanlúcar de Barrameda:**
 
