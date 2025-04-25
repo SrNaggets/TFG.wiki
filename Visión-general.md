@@ -20,8 +20,45 @@ He elegido este sistema para la necesidad del proyecto porque RAG permite combin
 
 Este paso es clave, ya que la calidad del sistema RAG depende directamente de la calidad, variedad y organización de los documentos que se le proporcionen.
 
-He convertido todos los documentos al mismo formato para poder trabajar con ellos de forma más sencilla.
+He convertido todos los documentos al mismo formato (txt) para poder trabajar con ellos de forma más sencilla.
 
 A partir de los documentos recopilados se construirán unidades de información más pequeñas, agrupadas según la categoría del contenido. Estas categorías son una forma de organizar y estructurar mejor la base de conocimiento, facilitando así la limpieza, el procesamiento automático y, en consecuencia, mejorando la precisión del sistema RAG.
+
+### 1.1.1) Categorias
+
+- 1. Historias de bodegas  
+Incluye documentos que recogen la historia de cada bodega: su fundación, evolución, cambios de propietarios, momentos clave y trayectoria en la región.
+
+Ejemplo: `gonzalez_byass_historia.txt` 
+
+
+- 2. Personas relevantes  
+Contiene perfiles y referencias a personas clave dentro de las bodegas: fundadores, propietarios, enólogos y figuras influyentes del entorno vitivinícola.
+
+Ejemplo: `antonio_flores_enologo.txt`
+  
+
+
+- 3. Vinos singulares  
+Describe vinos concretos producidos por las bodegas: su origen, elaboración, particularidades, nombre comercial y cualquier aspecto relevante que los haga únicos.
+
+Ejemplo: `los_cuatro_pagos.txt`
+  
+
+
+- 4. Ubicación y viñedos  
+Reúne información sobre los pagos, viñedos y terrenos donde cultivan las uvas, así como la ubicación geográfica de las bodegas.
+
+Ejemplo: `viñas_de_balbaina.txt`  
+
+
+- 5. Procesos artesanales o particulares  
+Contiene descripciones de técnicas singulares empleadas por las bodegas, como experimentos, métodos tradicionales, o procesos diferenciadores de producción.
+
+Ejemplo: `prensado_manual_entre_dos_aguas.txt`  
+
+### 1.1.2) Documentos
+
+- 1. La Imagen de los Vinos de Jerez - José Saldaña Trigo y Juan L. Repeto Prieto
 
 
