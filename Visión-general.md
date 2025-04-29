@@ -32,3 +32,14 @@ Este paso es clave, ya que la calidad del sistema RAG depende directamente de la
 - 8. (Estudio técnico) Las exportaciones de Vino y Brandy de Jerez
 - 9. (Estudio técnico) Reglamento del Consejo Regulador de Jerez
 
+## 1.2) Preprocesamiento del contenido
+
+Este paso consiste en preparar los documentos para poder introducirlos en una base de datos vectorial más adelante.
+
+### 1.2.1) Conversión del formato
+
+Convertiré el formato de los documentos a .txt usando Adobe Acrobat y LovePDF para la lectura de los documentos pdf que no tienen texto seleccionable mediante OCR PDF.
+
+### 1.2.2) Limpieza del contenido
+
+Se eliminan encabezados, pies de página repetidos, números de página. Se corrigen errores de OCR si los hubo. Se eliminan saltos de línea innecesarios o se uniforman. Automatizado con un script en Python.
