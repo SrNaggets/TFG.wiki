@@ -55,7 +55,7 @@ Instalar Langchain en Python "pip install langchain tiktoken" y ejecutar un scri
 
 Luego habrá que guardar los chunks en un archivo .json para no repetir el proceso cada vez, esto también está incluido en el script.
 
-### 1.4) Generar embeddings y moverlos a la base de datos vectorial
+## 1.4) Generar embeddings y moverlos a la base de datos vectorial
 
 Los embeddings son representaciones numéricas (vectores) de un texto que capturan su significado.
 En lugar de trabajar con palabras o frases como texto plano, los modelos de IA convierten esas frases en vectores (listas de números), que luego se pueden comparar fácilmente.
