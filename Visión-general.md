@@ -54,4 +54,20 @@ Instalar Langchain en Python "pip install langchain tiktoken" y ejecutar un scri
 
 Luego habrá que guardar los chunks en un archivo .json para no repetir el proceso cada vez, esto también está incluido en el script.
 
+### 1.4) Generar embeddings y moverlos a la base de datos vectorial
+
+Los embeddings son representaciones numéricas (vectores) de un texto que capturan su significado.
+En lugar de trabajar con palabras o frases como texto plano, los modelos de IA convierten esas frases en vectores (listas de números), que luego se pueden comparar fácilmente.
+
+Para esto voy a usar sentence-transformers, una biblioteca de Python que te permite convertir frases, párrafos o textos enteros en embeddings. Es fácil de usar y compatible con LangChain y ChromaDB, que será la base de datos vectorial que usaré.
+
+Necesitamos una base de datos vectorial para guardar embeddings eso no se puede hacer bien con bases de datos normales (como MySQL o SQLite), porque esas trabajan con palabras exactas o consultas estructuradas. 
+
+La pregunta del usuario también se convierte en un vector, entonces la base busca los vectores más parecidos y así encuentra los chunks más relevantes, aunque no contengan exactamente las mismas palabras.
+
+He decidido usar ChromaDB porque es una base de datos local, ligera y de fácil implementación, ideal para un entorno de desarrollo como el de un Trabajo de Fin de Grado. A diferencia de soluciones más complejas como Pinecone, ChromaDB no requiere conexión a internet ni configuración de servicios externos, lo que permite mantener todos los datos y operaciones en el entorno local, garantizando mayor control, privacidad y sencillez. Además, su integración nativa con bibliotecas como sentence-transformers y LangChain la convierte en una herramienta eficiente y accesible para construir sistemas de recuperación aumentada por generación (RAG) sin necesidad de infraestructura adicional.
+
+"pip install chromadb sentence-transformers"
+
+Para generar los embeddings a partir de los chunks y meterlos en la base de datos todo esto se hace en un script de Python
 
