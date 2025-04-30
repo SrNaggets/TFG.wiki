@@ -52,4 +52,6 @@ Usaré la herrmaienta Langchain, Biblioteca en Python orientada a sistemas RAG, 
 
 Instalar Langchain en Python "pip install langchain tiktoken" y ejecutar un script de python para hacer el chunking.
 
+Luego habrá que guardar los chunks en un archivo .json para no repetir el proceso cada vez, esto también está incluido en el script.
+
 
