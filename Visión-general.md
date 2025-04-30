@@ -17,8 +17,9 @@ He elegido este sistema para la necesidad del proyecto porque RAG permite combin
 ---
 ## 1.1) Preparación del entorno
 
-- Descargar Python
-- Descargar el modelo DeepSeek-R1 con Ollama. 
+- Descargar Python y crear un entorno virtual.
+- Descargar el modelo DeepSeek-R1 con Ollama apropiado para mi equipo local. "ollama pull deepseek-coder:6.7b"
+
 
 ## 1.2) Recopilación de documentos relevantes
 
@@ -71,3 +72,16 @@ He decidido usar ChromaDB porque es una base de datos local, ligera y de fácil 
 
 Para generar los embeddings a partir de los chunks y meterlos en la base de datos todo esto se hace en un script de Python
 
+## 1.5) Recuperación Aumentada
+
+Ahora es el momento de probar si el modelo descargado de Deepseek usando el contexto de la base de datos vectorial puede responder a la pregunta que se le haga sobre estos documentos de forma mas correcta. Esto se hara mediante un script en python que:
+
+1 - Pregunta al usuario.
+
+2 - Busca los NUM_CHUNKS más relevantes en la base de datos vectorial.
+
+3 - Construye un prompt RAG (pregunta + contexto).
+
+4 - Llama a DeepSeek localmente usando Ollama.
+
+5 - Muestra la respuesta final.
