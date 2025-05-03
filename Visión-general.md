@@ -17,8 +17,8 @@ He elegido este sistema para la necesidad del proyecto porque RAG permite combin
 ---
 ## 1.1) Preparación del entorno
 
-- Descargar Python y crear un entorno virtual.
-- Descargar el modelo DeepSeek-R1 con Ollama apropiado para mi equipo local. "ollama pull deepseek-coder:6.7b"
+- Descargar Python y crear un entorno virtual. Ya que Python es ideal para desarrollar un sistema RAG (Retrieval-Augmented Generation) debido a su amplia adopción en la comunidad de inteligencia artificial y su ecosistema robusto de bibliotecas especializadas.
+- Descargar el modelo Meta Llama 3 8B Instruct con Ollama . Ya que este modelo ha sido afinado específicamente para tareas de conversación y generación de texto basada en recuperación de información, lo que lo hace ideal para tus necesidades.
 
 
 ## 1.2) Recopilación de documentos relevantes
