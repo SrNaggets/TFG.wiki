@@ -62,6 +62,8 @@ En lugar de trabajar con palabras o frases como texto plano, los modelos de IA c
 
 Para esto voy a usar sentence-transformers, una biblioteca de Python que te permite convertir frases, párrafos o textos enteros en embeddings. Es fácil de usar y compatible con LangChain y ChromaDB, que será la base de datos vectorial que usaré.
 
+He utilizado el modelo de embeddings de sentence transformers: "intfloat/multilingual-e5-large". He elegido este por su capacidad para generar embeddings de alta calidad que capturan las sutilezas semánticas del lenguaje, facilitando una recuperación de información más precisa y relevante.
+
 Necesitamos una base de datos vectorial para guardar embeddings eso no se puede hacer bien con bases de datos normales (como MySQL o SQLite), porque esas trabajan con palabras exactas o consultas estructuradas. 
 
 La pregunta del usuario también se convierte en un vector, entonces la base busca los vectores más parecidos y así encuentra los chunks más relevantes, aunque no contengan exactamente las mismas palabras.
